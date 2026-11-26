@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "saldos_ml": [
+    14750,
+    15000,
+    14670
+  ],
+  "colores": [
+    "#72c3ef",
+    "#e17030",
+    "#8055a5"
+  ],
+  "nombres": [
+    "cucu",
+    "Bebida 2",
+    "Bebida 3"
+  ]
+}
